@@ -1,7 +1,15 @@
 //------------------------------------------------------------------------------
-// Fruit.h : base class declaration
+// Fruit.h
 // 
-// Demos class inheritance
+// CS 281-0593 Fall 2026
+// Week 5 sample code
+//
+// Class inheritance example
+//
+// Fruit is the base class
+// Strawberry class is derived from Fruit base class as public
+// Orange class is derived from Fruit base class as protected
+// Grape class is derived from Fruit base class as private
 //------------------------------------------------------------------------------
 #pragma once
 

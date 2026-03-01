@@ -1,14 +1,20 @@
 //------------------------------------------------------------------------------
-// Orange.h : derived class to illustrate class inheritance
+// Orange.hpp
+//
+// CS 281-0593 Fall 2026
+// Week 5 sample code
+//
+// Class inheritance example
 //
 // Orange class declaration/definition file
+// Orange class is derived from Fruit base class as protected
 //------------------------------------------------------------------------------
 #pragma once
 
 #include "Fruit.h"
 
 //------------------------------------------------------------------------------
-// Orange class is derived from protected Fruit base class
+// Orange class is derived from Fruit base class as protected
 //
 // public members of Fruit 
 //      become protected members of Orange
